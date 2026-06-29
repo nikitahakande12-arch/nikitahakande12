@@ -71,7 +71,7 @@
 ## 🏅 Achievements
 
 - 🏆 Trophies and Medals in Sports Competitions and Olympiads
-- 🎓 Top academic performer — CGPA 8.0/10
+- 🎓 Top academic performer — CGPA 8.02/10
 
 ---
 
